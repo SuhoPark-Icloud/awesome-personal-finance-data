@@ -1,0 +1,12 @@
+name: "Coinchi"
+description: "Coinchi is an Android and web app for tracking grocery spending from scanned receipts, individually or in a shared household. Free to use, with optional Premium statistics."
+source_url: "https://coinchi.co/en/grocery-budget-tracker/"
+category: "Expense Trackers"
+tags:
+  - "expense-tracking"
+  - "shared-budgets"
+  - "freemium"
+  - "mobile"
+icon_url: "https://coinchi.co/img/icon-512.png"
+markdown: "## Overview\n\nCoinchi is an Android and web app for tracking grocery spending from scanned receipts, individually or in a shared household. Free to use, with optional Premium statistics.\n\n## Pricing\n\nFree to use. Detailed statistics are part of the optional Coinchi Premium.\n\n## Links\n\n- Website: <https://coinchi.co/en/grocery-budget-tracker/>\n"
+updated_at: "2026-12-29 13:48"
